@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rajvardhan Patil | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;600;700&family=Syne:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="raj.css">
+</head>
+<body>
+
+<canvas id="matrix-canvas"></canvas>
+
+<div class="orb orb1"></div>
+<div class="orb orb2"></div>
+
+<div class="code-bg" id="code-bg"></div>
+
+<div id="progress-bar"></div>
+
+<div class="content">
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-logo">  <span>/</span>RP<span> </span></div>
+    <ul>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home" style="max-width:100%; padding-top:120px;">
+    <div class="hero-inner">
+      <p class="hero-tag">Hello, World! I'm</p>
+      <h1>
+        <span class="line1">Rajvardhan</span>
+        <span class="line2">Patil</span>
+      </h1>
+      <div class="hero-desc">
+        <span class="comment">// B.Tech CSE Graduate </span><br>
+        <span class="keyword">const</span> role = <span class="string">"Frontend Developer"</span>;<br>
+        <span class="keyword">const</span> location = <span class="string">"Kolhapur, India"</span>;<br>
+        <span class="keyword">const</span> status = <span class="string">"Open to Opportunities 🚀"</span>;
+      </div>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+    </div>
+
+    <!-- Terminal Card -->
+    <div class="terminal">
+      <div class="terminal-header">
+        <div class="dot dot-red"></div>
+        <div class="dot dot-yellow"></div>
+        <div class="dot dot-green"></div>
+        <span class="terminal-title">rajvardhan.json</span>
+      </div>
+      <div class="terminal-body">
+        <span class="t-bracket">{</span><br>
+        <span class="t-line">&nbsp;&nbsp;<span class="t-key">"name"</span>: <span class="t-val">"Rajvardhan Patil"</span>,</span>
+        <span class="t-line">&nbsp;&nbsp;<span class="t-key">"role"</span>: <span class="t-val">"Web Developer"</span>,</span>
+        <span class="t-line">&nbsp;&nbsp;<span class="t-key">"education"</span>: <span class="t-val">"B.Tech CSE"</span>,</span>
+        <span class="t-line">&nbsp;&nbsp;<span class="t-key">"skills"</span>: [</span>
+        <span class="t-line">&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-val">"React JS"</span>, <span class="t-val">"JavaScript"</span>,</span>
+        <span class="t-line">&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-val">"HTML/CSS"</span>, <span class="t-val">"MongoDB"</span>,</span>
+        <span class="t-line">&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-val">"C++"</span>, <span class="t-val">"SQL"</span></span>
+        <span class="t-line">&nbsp;&nbsp;],</span>
+        <span class="t-line">&nbsp;&nbsp;<span class="t-key">"available"</span>: <span style="color:#f59e0b">true</span></span>
+        <span class="t-bracket">}</span> <span class="t-cursor"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <p class="section-label reveal">Technical Skills</p>
+    <h2 class="section-title reveal">My Tech Stack</h2>
+    <div class="skills-grid">
+      <div class="skill-card reveal"><span class="skill-icon">⚛️</span><div class="skill-name">React JS</div><div class="skill-cat">Framework</div></div>
+      <div class="skill-card reveal"><span class="skill-icon">📜</span><div class="skill-name">JavaScript</div><div class="skill-cat">Language</div></div>
+      <div class="skill-card reveal"><span class="skill-icon">🌐</span><div class="skill-name">HTML5</div><div class="skill-cat">Markup</div></div>
+      <div class="skill-card reveal"><span class="skill-icon">🎨</span><div class="skill-name">CSS3</div><div class="skill-cat">Styling</div></div>
+      <div class="skill-card reveal"><span class="skill-icon">🅱️</span><div class="skill-name">Bootstrap</div><div class="skill-cat">UI Framework</div></div>
+      <!-- <div class="skill-card reveal"><span class="skill-icon">☕</span><div class="skill-name">Java</div><div class="skill-cat">Language</div></div> -->
+      <div class="skill-card reveal"><span class="skill-icon">⚙️</span><div class="skill-name">C / C++</div><div class="skill-cat">Language</div></div>
+      <div class="skill-card reveal"><span class="skill-icon">🍃</span><div class="skill-name">MongoDB</div><div class="skill-cat">Database</div></div>
+      <div class="skill-card reveal"><span class="skill-icon">🗄️</span><div class="skill-name">SQL</div><div class="skill-cat">Database</div></div>
+      <div class="skill-card reveal"><span class="skill-icon">📐</span><div class="skill-name">RWD</div><div class="skill-cat">Design</div></div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <p class="section-label reveal">Work</p>
+    <h2 class="section-title reveal">Featured Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card reveal">
+        <span class="project-num">01</span>
+        <div class="project-tag">Full Stack</div>
+        <h3>E-Commerce Shopping Website</h3>
+        <p>A fully functional e-commerce platform featuring product browsing, shopping cart management, and checkout. Integrated backend for user authentication and transaction data management.</p>
+        <div class="project-tech">
+          <span class="tech-pill">HTML</span>
+          <span class="tech-pill">CSS</span>
+          <span class="tech-pill">JavaScript</span>
+          <span class="tech-pill">Backend API</span>
+        </div>
+      </div>
+      <div class="project-card reveal">
+        <span class="project-num">02</span>
+        <div class="project-tag">Full Stack</div>
+        <h3>Farmhouse Accommodation</h3>
+        <p>An online farmhouse booking platform with a user-friendly frontend, booking management system, user authentication, and smooth booking confirmations via API integration.</p>
+        <div class="project-tech">
+          <span class="tech-pill">HTML</span>
+          <span class="tech-pill">CSS</span>
+          <span class="tech-pill">REST API</span>
+          <span class="tech-pill">Authentication</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <p class="section-label reveal">Journey</p>
+    <h2 class="section-title reveal">Internship</h2>
+    <div class="exp-timeline">
+      <div class="exp-item reveal">
+        <div class="exp-period">June 2024 – July 2024</div>
+        <h3>Web Development Intern</h3>
+        <div class="exp-company">Comtranse Technology Pvt. Ltd.</div>
+        <p>Gained hands-on experience with core frontend technologies including HTML, CSS, Bootstrap, and JavaScript. Worked on real-world projects and sharpened practical development skills in a professional environment.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <p class="section-label reveal">Academic</p>
+    <h2 class="section-title reveal">Education</h2>
+    <div class="edu-grid">
+      <div class="edu-card reveal">
+        <span class="edu-icon">🎓</span>
+        <div class="edu-year">2025</div>
+        <div class="edu-degree">B.Tech – Computer Science Engineering</div>
+        <div class="edu-school">Dr. D. Y. Patil College of Engineering, Salokhenagar, Kolhapur</div>
+      </div>
+      <div class="edu-card reveal">
+        <span class="edu-icon">🏫</span>
+        <div class="edu-year">2021</div>
+        <div class="edu-degree">HSC – Higher Secondary</div>
+        <div class="edu-school">Sou. S. M. Lohia Junior College, Kolhapur</div>
+      </div>
+      <div class="edu-card reveal">
+        <span class="edu-icon">📚</span>
+        <div class="edu-year">2019</div>
+        <div class="edu-degree">SSC – Secondary School</div>
+        <div class="edu-school">Shri Ram Highschool and Junior College, Kuditre, Kolhapur</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="contact-wrapper reveal">
+      <h3>Let's Build Something</h3>
+      <p>// Open to full-time roles, internships &amp; freelance projects</p>
+      <div class="contact-links">
+        <a href="mailto:rajpatil7225@gmail.com" class="contact-link">📧 rajpatil7225@gmail.com</a>
+        <a href="tel:7517447225" class="contact-link">📞 7517447225</a>
+        <a href="https://www.linkedin.com/in/rajvardhan-patil-18dec2022" target="_blank" class="contact-link">🔗 LinkedIn</a>
+        <a href="#" class="contact-link">📍 Kolhapur, India</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Designed &amp; Built by <span>Rajvardhan Patil</span> · © 2025</p>
+  </footer>
+
+</div>
+
+<script src="raj.js"></script>
+</body>
+</html>
